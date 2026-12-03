@@ -1,0 +1,8 @@
+{
+  "name": "Remix ARcam",
+  "description": "Ncam pro DSLR \u0026 medium-format camera with Auto/Pro modes, Shutter/ISO/Aperture/WB/EV controls, RAW DNG, Focus Peaking, and subtle natural AI color grading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

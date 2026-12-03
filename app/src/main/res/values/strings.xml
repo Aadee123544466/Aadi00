@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ARcam</string>
+    <string name="camera_permission_title">Camera Access Required</string>
+    <string name="camera_permission_rationale">ARcam needs direct hardware camera access for manual exposure, RAW DNG capture, and live optical telemetry.</string>
+    <string name="grant_camera_permission">Enable Camera</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="capture_photo">Capture Photo</string>
+    <string name="switch_camera">Switch Camera Lens</string>
+    <string name="open_gallery">Open Photo Studio</string>
+    <string name="toggle_grid">Composition Grid</string>
+    <string name="toggle_histogram">Live Histogram</string>
+    <string name="toggle_peaking">Focus Peaking</string>
+    <string name="toggle_zebra">Highlight Zebras</string>
+    <string name="toggle_level">Horizon Level</string>
+    <string name="pro_settings">Hardware &amp; Processing</string>
+    <string name="import_photo">Import Photo</string>
+    <string name="ai_mode_hybrid">AI HYB</string>
+    <string name="ai_mode_offline">AI LOC</string>
+    <string name="ai_mode_pure">RAW LUT</string>
+    <string name="ae_af_lock">AE/AF Lock</string>
+    <string name="offline_ai_master">Offline AI</string>
+    <string name="cloud_ai_master">Cloud AI</string>
+</resources>
